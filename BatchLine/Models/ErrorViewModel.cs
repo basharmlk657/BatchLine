@@ -1,4 +1,4 @@
-namespace Backery_Inventory_System.Models
+namespace BatchLine.Models
 {
     public class ErrorViewModel
     {

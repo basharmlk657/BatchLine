@@ -1,9 +1,9 @@
-using Backery_Inventory_System.Models;
+using BatchLine.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using System.Diagnostics;
 
-namespace Backery_Inventory_System.Controllers
+namespace BatchLine.Controllers
 {
     public class HomeController : Controller
     {

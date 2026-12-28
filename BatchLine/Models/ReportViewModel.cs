@@ -1,6 +1,6 @@
-﻿using System.Collections.Generic;
+using System.Collections.Generic;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class ReportViewModel
     {

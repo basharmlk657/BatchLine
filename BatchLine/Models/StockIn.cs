@@ -1,7 +1,7 @@
-﻿using System;
+using System;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class StockIn
     {

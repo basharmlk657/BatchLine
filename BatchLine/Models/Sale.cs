@@ -1,8 +1,8 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class Sale
     {

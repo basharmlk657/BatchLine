@@ -1,6 +1,6 @@
 {
   "profiles": {
-    "Backery Inventory System": {
+    "BatchLine": {
       "commandName": "Project",
       "launchBrowser": true,
       "environmentVariables": {

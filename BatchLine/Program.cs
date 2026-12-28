@@ -3,7 +3,7 @@ using System.Linq;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
-using BakeryInventorySystem.Models;
+using BatchLine.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 

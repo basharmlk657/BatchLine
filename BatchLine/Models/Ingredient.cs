@@ -1,7 +1,7 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class Ingredient
     {

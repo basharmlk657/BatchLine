@@ -1,6 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class AppUser
     {

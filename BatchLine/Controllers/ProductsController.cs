@@ -1,10 +1,10 @@
-﻿using System.Linq;
+using System.Linq;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
-using BakeryInventorySystem.Models;
+using BatchLine.Models;
 
-namespace BakeryInventorySystem.Controllers
+namespace BatchLine.Controllers
 {
     public class ProductsController : Controller
     {

@@ -1,9 +1,9 @@
-﻿using System.Linq;
+using System.Linq;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using BakeryInventorySystem.Models;
+using BatchLine.Models;
 
-namespace BakeryInventorySystem.Controllers
+namespace BatchLine.Controllers
 {
     public class CategoriesController : Controller
     {

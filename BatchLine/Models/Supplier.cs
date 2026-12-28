@@ -1,7 +1,7 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.Collections.Generic;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class Supplier
     {

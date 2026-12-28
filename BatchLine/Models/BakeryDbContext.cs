@@ -1,6 +1,6 @@
-﻿using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore;
 
-namespace BakeryInventorySystem.Models
+namespace BatchLine.Models
 {
     public class BakeryDbContext : DbContext
     {

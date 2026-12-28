@@ -1,9 +1,9 @@
-﻿using System;
+using System;
 using Microsoft.EntityFrameworkCore.Migrations;
 
 #nullable disable
 
-namespace Backery_Inventory_System.Migrations
+namespace BatchLine.Migrations
 {
     /// <inheritdoc />
     public partial class InitialCreate : Migration
